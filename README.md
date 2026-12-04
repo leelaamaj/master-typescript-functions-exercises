@@ -4,11 +4,13 @@
 
 > By [@alesanchezr](https://twitter.com/alesanchezr) and [other contributors](https://github.com/4GeeksAcademy/master-typescript-functions-exercises/graphs/contributors) at [4Geeks Academy](https://4geeksacademy.com/)
 
-_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/master-typescript-functions-exercises/blob/main/README.es.md) :es:_
+_Estas instrucciones también están disponibles en [Español](README.es.md) :es:_
 
 <!-- endhide -->
 
 ### 42 auto-graded TypeScript exercises
+
+This student fork contains the completed exercise implementations. The Academy repository remains the upstream starter and grading reference.
 
 Hands-on exercises focused on function declaration, parameters, return types, `void` procedures, and primitive values.
 
@@ -16,7 +18,7 @@ Hands-on exercises focused on function declaration, parameters, return types, `v
 
 ## One-click installation
 
-Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/master-typescript-functions-exercises) or [Gitpod](https://gitpod.io#https://github.com/4GeeksAcademy/master-typescript-functions-exercises).
+Open in [Codespaces](https://codespaces.new/?repo=leelaamaj/master-typescript-functions-exercises) or [Gitpod](https://gitpod.io#https://github.com/leelaamaj/master-typescript-functions-exercises).
 
 ## Local installation
 
@@ -50,9 +52,7 @@ learnpack start
 
 Each exercise contains:
 
-1. `app.ts`: official student source (starter only).
+1. `app.ts`: TypeScript implementation in this fork.
 2. `app.js`: runtime entry for LearnPack UI `Run` button.
 3. `README.md` + `README.es.md`: instructions.
 4. `test.js`: automatic grading script.
-
-`app.ts` and `app.js` are intentionally starter templates (no solved logic).
